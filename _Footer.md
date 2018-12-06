@@ -1,0 +1,1 @@
+https://github.com/sk601/site/wiki/%E7%88%BD%E5%AE%A2%E8%A7%86%E9%A2%91%E6%9C%80%E6%96%B0%E5%9C%B0%E5%9D%80
